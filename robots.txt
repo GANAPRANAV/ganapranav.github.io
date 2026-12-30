@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://ganapranav.github.io
+Sitemap: https://ganapranav.github.io/sitemap.xml
